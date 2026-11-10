@@ -32,7 +32,7 @@ Dir.glob("**/*.md").reject { |p| p.start_with?("_site/", "vendor/", "node_module
   end
 end
 
-expected_urls = %w[/ /chapters/ /introduction/ /safety/ /github-setup/ /agent-rules/ /license/]
+expected_urls = %w[/ /chapters/ /introduction/ /safety/ /github-setup/ /agent-rules/ /agent-cli/ /license/]
 errors << "Unexpected public pages" unless pages.values.sort == expected_urls.sort
 errors << "Unexpected project URL" unless config["baseurl"] == "/my-ai-lesson-repo"
 errors << "Wrong repository" unless config["repository"] == "Sia424/my-ai-lesson-repo"
@@ -53,7 +53,7 @@ errors << "Missing responsive styles" unless File.read("assets/site/style.css").
 
 if ARGV.include?("--built")
   errors << "No Jekyll build found" unless File.directory?("_site")
-  expected_files = expected_urls.map { |p| "#{p.sub(%r{^/}, '')}index.html" } + ["assets/site/style.css"]
+  expected_files = expected_urls.map { |p| "#{p.sub(%r{^/}, '')}index.html" } + ["assets/site/style.css"] + Dir.glob("assets/**/*.{png,jpg,jpeg,svg,webp}")
   actual_files = Dir.glob("_site/**/*").select { |p| File.file?(p) }.map { |p| p.sub("_site/", "") }
   # GitHub's native builder can add its default theme stylesheet.
   allowed_files = expected_files + ["assets/css/style.css"]

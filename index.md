@@ -30,9 +30,14 @@ home: true
     <h2>给 Agent 立规矩：长期规则文档（AGENTS.md）怎么写 <span aria-hidden="true">↗</span></h2>
     <p>立好规矩不烧心：对比 8 款主流工具的规则文档配置方式，附办公白领可直接套用的最佳实践模板。</p>
   </a>
+  <a class="chapter-card" href="{{ '/agent-cli/' | relative_url }}">
+    <span class="number">CHAPTER 05</span>
+    <h2>认识与使用 Agent CLI <span aria-hidden="true">↗</span></h2>
+    <p>弄清项目、目录与工程能力，对比 CLI 与桌面端优劣，掌握主流 Agent CLI 的常用命令与操作。</p>
+  </a>
 </div>
 
-<p class="update-note">目前已完成前四章。需求描述、协作方法与长期规则等后续内容持续更新中。</p>
+<p class="update-note">目前已完成前五章。需求描述、协作方法与长期规则等后续内容持续更新中。</p>
 
 ## 怎样阅读
 
