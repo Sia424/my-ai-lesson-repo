@@ -22,6 +22,7 @@ exclude:
   - CLAUDE.md
   - ROADMAP.md
   - PUBLISH_PLAN.md
+  - SKILL_RESEARCH.md
   - LICENSE
   - Gemfile
   - Gemfile.lock

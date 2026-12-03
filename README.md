@@ -11,6 +11,7 @@
 目前可阅读[第一章“认识 AI Agent”](docs/01.认识-AI-Agent.md)、[第二章“使用 Agent 前，先知道这些安全常识”](docs/02.使用-Agent-前，先知道这些安全常识.md)、[第三章“让 WorkBuddy 手把手教你注册 GitHub 账号”](docs/03.让-WorkBuddy-手把手教你注册-GitHub-账号.md)、[第四章“给 Agent 立规矩：长期规则文档（AGENTS.md）怎么写”](docs/04.给-Agent-立规矩：长期规则文档（AGENTS.md）怎么写.md)和[第五章“认识与使用 Agent CLI”](docs/05.认识与使用-Agent-CLI.md)，涵盖基础概念、公众号写作练习、个人助手安全边界、工具保护机制、GitHub 注册与 SSH 配置、8 款主流 Agent 工具的长期规则文档配置与编写模板，以及 Agent CLI 的选型对比与常用操作。后续章节持续更新中。
 
 - [正文目录](docs/README.md)
+- [第六章“认识与使用 Skill：找到合适的，也能做出自己的”](docs/06.认识与使用-Skill.md)：理解组成与加载机制，借助 AI 搜索和比较现成 Skill，制作并验证自己的技能。
 - [工具指南说明](guides/README.md)
 - [配套材料说明](examples/README.md)
 
